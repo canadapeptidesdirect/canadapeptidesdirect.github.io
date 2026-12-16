@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://canadapeptidesdirect.github.io/sitemap.xml
